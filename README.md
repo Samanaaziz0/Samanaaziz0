@@ -47,7 +47,7 @@ into working products that make an impact.
 |:---:|:---:|
 | 🤖 **Artificial Intelligence** | Building AI-powered applications and exploring ML models |
 | 🌐 **Web Development** | Full stack apps with React, Node.js & MongoDB |
-| 📱 **Android App Development** | Native Android apps using Java & Android Studio |
+| 📱 **Android App Development** | Native Android apps using Java, Flutter, Kotlin & Android Studio |
 
 </div>
 
